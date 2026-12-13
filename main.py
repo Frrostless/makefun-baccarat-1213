@@ -1,17 +1,15 @@
-# v3 revised
+# v4 revised
 import os
 
-ENTRY = """Baccarat Rouge 540 家用复刻配方（原创致敬版，仅依据公开香调：藏红花、茉莉、琥珀木、龙涎香、冷杉香脂、雪松、甘蔗、降龙涎香醚、橡木苔；非商业配方复制）。
+ENTRY = """Baccarat Rouge 540, the careful home recipe: same public-note architecture (saffron, jasmine, amberwood, ambergris, fir balsam, cedar, sugar cane, ambroxan, oakmoss), built to be faithful and skin-sensible. Original inspired-by blend.
 
-材料（香精原料店/电商均可购）：降龙涎香醚（ambroxan）晶体、乙基麦芽酚晶体、藏红花丝（超市香料区）、茉莉净油或茉莉香精油、Hedione（希蒂莺）、大西洋雪松精油、冷杉香脂、Evernyl（橡木苔替代物，更温和）、二丙二醇（DPG）、香水酒精（或95度食用酒精）、30ml棕色玻璃喷瓶、0.01g电子秤、滴管。
+Buy: ambroxan, ethyl maltol, hedione, jasmine absolute (or a jasmine base), safraleine or saffron tincture (0.2 g threads in 10 ml alcohol, 7 days), Virginia cedarwood oil, fir balsam absolute, evernyl instead of raw oakmoss absolute, DPG, perfumer's alcohol, 30 ml amber spray bottle, 0.01 g scale. Perfumery suppliers and Amazon stock all of it.
 
-香精原液配比（共10g）：降龙涎香醚3.2g（32%，龙涎与琥珀木主体）、乙基麦芽酚1.4g（14%，甘蔗棉花糖感）、Hedione 1.6g（16%，茉莉的空气感）、茉莉净油0.5g（5%）、藏红花酊剂0.8g（8%；0.2g藏红花丝泡10ml酒精7天后过滤）、雪松精油1.2g（12%）、冷杉香脂0.6g（6%）、Evernyl 0.3g（3%）、DPG 0.4g（4%，溶解晶体）。
+Concentrate (10 g): ambroxan 3.0 g (30%), ethyl maltol 1.2 g (12% — above this it turns to burnt sugar on skin), hedione 1.8 g (18%), jasmine 0.4 g (4%), saffron tincture 0.7 g (7%), cedarwood 1.3 g (13%), fir balsam 0.5 g (5%), evernyl 0.2 g (2%, deliberately under typical oakmoss limits), DPG 0.9 g (9%) to keep crystals dissolved.
 
-调配顺序：①DPG隔水温热，先溶乙基麦芽酚，再溶降龙涎香醚，搅至澄清；②加入雪松、冷杉、Evernyl，静置24小时；③最后加Hedione、茉莉、藏红花酊，保住前调明亮；④稀释：原液6g + 香水酒精24g = 30g，浓度20%香精级。
+Method: dissolve ethyl maltol then ambroxan in warmed DPG; add cedar, fir, evernyl; rest 24 h; add hedione, jasmine, saffron; dilute 5.4 g concentrate into 24.6 g alcohol for an 18% parfum in a 30 ml bottle — the strength where the amber reads expensive instead of loud.
 
-熟化：密封避光室温放3周，每2-3天轻摇；第二周藏红花的辛辣边会变圆润。冷藏24小时后如浑浊用咖啡滤纸过滤再装瓶。
-
-使用与保存：脉搏处喷2下，不要揉搓，留香8-12小时，前2小时扩散明显。直立存于阴凉避光处，远离明火（易燃）。首次使用前在手肘内侧试涂24小时；避开破损皮肤，如刺痒停用。橡木苔类原料已用更安全的Evernyl替代且用量低。"""
+Macerate 4 weeks dark, shake twice a week; filter cold if needed. Safety, plainly: flammable, keep from flame; patch-test 24 h; not for broken skin, children, or anyone pregnant without medical advice; if you are sensitive to mossy materials, drop evernyl to 0.1 g and add the difference as cedar. Store cool, dark, upright; use within 18 months. Two sprays, pulse points, no rubbing — the drydown at hour six is the part people ask about."""
 
 out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 os.makedirs(out_dir, exist_ok=True)
