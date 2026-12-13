@@ -1,17 +1,17 @@
-# v2 revised
+# v3 revised
 import os
 
-ENTRY = """Baccarat Rouge 540 at home, beginner drops version (10 ml bottle). Inspired by the public notes only: saffron and jasmine over amberwood and ambergris, on fir balsam, cedar, sugar cane, ambroxan and oakmoss.
+ENTRY = """Baccarat Rouge 540 家用复刻配方（原创致敬版，仅依据公开香调：藏红花、茉莉、琥珀木、龙涎香、冷杉香脂、雪松、甘蔗、降龙涎香醚、橡木苔；非商业配方复制）。
 
-You need: ambroxan solution 10% in DPG (buy pre-diluted, it saves a scale), ethyl maltol 10% solution, jasmine fragrance oil, saffron fragrance oil or a pinch of saffron threads steeped in vodka for a week, cedarwood essential oil, fir needle/balsam essential oil, oakmoss fragrance oil, perfumer's alcohol or 190-proof Everclear, a 10 ml glass spray bottle, disposable pipettes. All from Amazon, Etsy perfumery shops, or a craft store.
+材料（香精原料店/电商均可购）：降龙涎香醚（ambroxan）晶体、乙基麦芽酚晶体、藏红花丝（超市香料区）、茉莉净油或茉莉香精油、Hedione（希蒂莺）、大西洋雪松精油、冷杉香脂、Evernyl（橡木苔替代物，更温和）、二丙二醇（DPG）、香水酒精（或95度食用酒精）、30ml棕色玻璃喷瓶、0.01g电子秤、滴管。
 
-Drops (about 20 drops = 1 ml): ambroxan 10% 60 drops, ethyl maltol 10% 30 drops, jasmine oil 12 drops, saffron tincture 16 drops, cedarwood 20 drops, fir balsam 10 drops, oakmoss oil 6 drops. That is roughly 7.7 ml of scent blend; top the bottle to 10 ml with alcohol for about a 15-18% eau de parfum strength once you count the pre-dilutions honestly — strong but wearable, two sprays maximum.
+香精原液配比（共10g）：降龙涎香醚3.2g（32%，龙涎与琥珀木主体）、乙基麦芽酚1.4g（14%，甘蔗棉花糖感）、Hedione 1.6g（16%，茉莉的空气感）、茉莉净油0.5g（5%）、藏红花酊剂0.8g（8%；0.2g藏红花丝泡10ml酒精7天后过滤）、雪松精油1.2g（12%）、冷杉香脂0.6g（6%）、Evernyl 0.3g（3%）、DPG 0.4g（4%，溶解晶体）。
 
-Order matters: base first (ambroxan, ethyl maltol, cedar, fir, oakmoss), swirl, wait a day; heart and top second (jasmine, saffron); alcohol last, slowly, down the side of the bottle.
+调配顺序：①DPG隔水温热，先溶乙基麦芽酚，再溶降龙涎香醚，搅至澄清；②加入雪松、冷杉、Evernyl，静置24小时；③最后加Hedione、茉莉、藏红花酊，保住前调明亮；④稀释：原液6g + 香水酒精24g = 30g，浓度20%香精级。
 
-Macerate 2 weeks in a dark cupboard, shake daily for the first week. It smells sharp and medicinal on day one and like warm amber sugar by day fourteen — do not judge it early.
+熟化：密封避光室温放3周，每2-3天轻摇；第二周藏红花的辛辣边会变圆润。冷藏24小时后如浑浊用咖啡滤纸过滤再装瓶。
 
-Apply to wrists and the sides of the neck; store away from sunlight and heat. Flammable: keep from candles and stoves. Patch-test 24 hours before first wear, keep off broken skin, and if the oakmoss oil itches, remake without it — the ambroxan carries the base on its own."""
+使用与保存：脉搏处喷2下，不要揉搓，留香8-12小时，前2小时扩散明显。直立存于阴凉避光处，远离明火（易燃）。首次使用前在手肘内侧试涂24小时；避开破损皮肤，如刺痒停用。橡木苔类原料已用更安全的Evernyl替代且用量低。"""
 
 out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 os.makedirs(out_dir, exist_ok=True)
