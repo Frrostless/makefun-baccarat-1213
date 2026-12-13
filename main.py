@@ -1,15 +1,17 @@
-# v4 revised
+# v5 revised
 import os
 
-ENTRY = """Baccarat Rouge 540, the careful home recipe: same public-note architecture (saffron, jasmine, amberwood, ambergris, fir balsam, cedar, sugar cane, ambroxan, oakmoss), built to be faithful and skin-sensible. Original inspired-by blend.
+ENTRY = """Baccarat Rouge 540 by the calendar: a staged home recipe from the public notes (saffron, jasmine, amberwood, ambergris, fir balsam, cedar, sugar cane, ambroxan, oakmoss). Original inspired-by formula; the staging is the trick most home blends skip.
 
-Buy: ambroxan, ethyl maltol, hedione, jasmine absolute (or a jasmine base), safraleine or saffron tincture (0.2 g threads in 10 ml alcohol, 7 days), Virginia cedarwood oil, fir balsam absolute, evernyl instead of raw oakmoss absolute, DPG, perfumer's alcohol, 30 ml amber spray bottle, 0.01 g scale. Perfumery suppliers and Amazon stock all of it.
+Materials: ambroxan crystals, ethyl maltol, hedione, jasmine absolute, saffron threads, Atlas cedarwood oil, fir balsam absolute, evernyl (oakmoss substitute), DPG, perfumer's alcohol, 30 ml amber bottle, 0.01 g scale, pipettes — perfumery shops or Amazon.
 
-Concentrate (10 g): ambroxan 3.0 g (30%), ethyl maltol 1.2 g (12% — above this it turns to burnt sugar on skin), hedione 1.8 g (18%), jasmine 0.4 g (4%), saffron tincture 0.7 g (7%), cedarwood 1.3 g (13%), fir balsam 0.5 g (5%), evernyl 0.2 g (2%, deliberately under typical oakmoss limits), DPG 0.9 g (9%) to keep crystals dissolved.
+Day 0, the base: warm 0.5 g DPG, dissolve 1.3 g ethyl maltol (sugar cane) and 3.1 g ambroxan (ambergris/amberwood); stir in 1.2 g cedarwood, 0.6 g fir balsam, 0.3 g evernyl. Seal. This amber block needs a full week alone or the cedar shouts.
+Day 7, the heart: add 1.7 g hedione and 0.5 g jasmine absolute; the blend turns from woody to luminous. Rest 3 days.
+Day 10, the top: add 0.8 g saffron tincture (0.2 g threads steeped 7 days in 10 ml alcohol, strained). Saffron added early goes medicinal; added now it stays a bright, leathery sparkle.
+Day 14, dilution: 6 g concentrate + 24 g perfumer's alcohol = 30 ml at 20%.
+Days 14-28, maceration: dark cupboard, shake every few days; chill and coffee-filter on day 28 if hazy.
 
-Method: dissolve ethyl maltol then ambroxan in warmed DPG; add cedar, fir, evernyl; rest 24 h; add hedione, jasmine, saffron; dilute 5.4 g concentrate into 24.6 g alcohol for an 18% parfum in a 30 ml bottle — the strength where the amber reads expensive instead of loud.
-
-Macerate 4 weeks dark, shake twice a week; filter cold if needed. Safety, plainly: flammable, keep from flame; patch-test 24 h; not for broken skin, children, or anyone pregnant without medical advice; if you are sensitive to mossy materials, drop evernyl to 0.1 g and add the difference as cedar. Store cool, dark, upright; use within 18 months. Two sprays, pulse points, no rubbing — the drydown at hour six is the part people ask about."""
+Wear 2 sprays on pulse points; expect 8-12 hours with a sugary amber trail. Store upright, cool, dark, away from flame. Patch-test 24 hours first, avoid broken skin, stop if it irritates. Total concentrate 10 g; the staged version costs the same as a one-day mix and smells a tier closer."""
 
 out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 os.makedirs(out_dir, exist_ok=True)
