@@ -1,17 +1,17 @@
-# v5 revised
+# final revised
 import os
 
-ENTRY = """Baccarat Rouge 540 by the calendar: a staged home recipe from the public notes (saffron, jasmine, amberwood, ambergris, fir balsam, cedar, sugar cane, ambroxan, oakmoss). Original inspired-by formula; the staging is the trick most home blends skip.
+ENTRY = """Baccarat Rouge 540, home-blended: a 20% parfum built from the public notes (saffron, jasmine, amberwood, ambergris, fir balsam, cedar, sugar cane, ambroxan, oakmoss). Original inspired-by formula, not the commercial one.
 
-Materials: ambroxan crystals, ethyl maltol, hedione, jasmine absolute, saffron threads, Atlas cedarwood oil, fir balsam absolute, evernyl (oakmoss substitute), DPG, perfumer's alcohol, 30 ml amber bottle, 0.01 g scale, pipettes — perfumery shops or Amazon.
+Materials (perfumery suppliers / Amazon / eBay): ambroxan crystals, ethyl maltol crystals, saffron threads (grocery spice aisle), jasmine absolute or jasmine fragrance oil, hedione, Atlas cedarwood oil, fir balsam absolute, evernyl (oakmoss substitute), dipropylene glycol (DPG), perfumer's alcohol (190-proof Everclear works), a 30 ml amber glass spray bottle, a small scale (0.01 g), pipettes.
 
-Day 0, the base: warm 0.5 g DPG, dissolve 1.3 g ethyl maltol (sugar cane) and 3.1 g ambroxan (ambergris/amberwood); stir in 1.2 g cedarwood, 0.6 g fir balsam, 0.3 g evernyl. Seal. This amber block needs a full week alone or the cedar shouts.
-Day 7, the heart: add 1.7 g hedione and 0.5 g jasmine absolute; the blend turns from woody to luminous. Rest 3 days.
-Day 10, the top: add 0.8 g saffron tincture (0.2 g threads steeped 7 days in 10 ml alcohol, strained). Saffron added early goes medicinal; added now it stays a bright, leathery sparkle.
-Day 14, dilution: 6 g concentrate + 24 g perfumer's alcohol = 30 ml at 20%.
-Days 14-28, maceration: dark cupboard, shake every few days; chill and coffee-filter on day 28 if hazy.
+Concentrate, by weight (10 g total): ambroxan 3.2 g (32%, the ambergris/amberwood body), ethyl maltol 1.4 g (14%, the sugar-cane cotton-candy glow), hedione 1.6 g (16%, airy jasmine lift), jasmine absolute 0.5 g (5%), saffron tincture 0.8 g (8%; soak 0.2 g threads in 10 ml alcohol for 7 days, strain), Atlas cedarwood 1.2 g (12%), fir balsam 0.6 g (6%), evernyl 0.3 g (3%), DPG 0.4 g (4%, solvent for the crystals).
 
-Wear 2 sprays on pulse points; expect 8-12 hours with a sugary amber trail. Store upright, cool, dark, away from flame. Patch-test 24 hours first, avoid broken skin, stop if it irritates. Total concentrate 10 g; the staged version costs the same as a one-day mix and smells a tier closer."""
+Order: (1) Warm the DPG in a water bath, dissolve the ethyl maltol, then the ambroxan, stirring until clear. (2) Add cedarwood, fir balsam and evernyl; rest 24 hours. (3) Add hedione, jasmine and saffron tincture last so the top notes stay bright. (4) Dilute: 6 g concentrate + 24 g perfumer's alcohol = 30 g at 20% parfum strength.
+
+Maceration: seal, keep dark at room temperature 3 weeks, shake gently every 2-3 days; the saffron edge rounds off in week two. Chill 24 hours, coffee-filter if hazy, bottle.
+
+Wear/store: 2 sprays on pulse points, never rub; lasts 8-12 hours, projects the first 2. Store upright, cool and dark, away from flame (flammable). Patch-test on the inner elbow for 24 hours first; keep oakmoss-type materials low (evernyl here is already the safer substitute), avoid on broken skin, and stop if irritation appears. Makes one 30 ml bottle for roughly the price of two coffees per refill once you own the crystals."""
 
 out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 os.makedirs(out_dir, exist_ok=True)
